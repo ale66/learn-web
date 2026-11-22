@@ -250,6 +250,7 @@ ale66
 <li><p>source: <a href="https://github.com/ale66/ale66.github.io" target="_blank">github.com/ale66/ale66.github.io</a>, and</p></li>
 <li><p>rendering: <a href="https://ale66.github.io" target="_blank">ale66.github.io</a></p></li>
 </ul>
+<p><a href="https://youtu.be/fqFjuX4VZmU?si=B13QTVh731BElPR0">Jekyll</a> runs in the background, on GitHub servers, to re-create the page at each commit</p>
 </section>
 <section id="lab-experience" class="slide level2">
 <h2>Lab experience</h2>
@@ -397,20 +398,33 @@ ale66
 <span id="cb4-3"><a href="" aria-label="3"></a><span class="fu">git</span> commit <span class="at">-m</span> <span class="st">"update my page"</span></span>
 <span id="cb4-4"><a href="" aria-label="4"></a><span class="fu">git</span> push</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
-<section id="a-site-with-several-pages" class="slide level2">
-<h2>A site with several pages</h2>
+<section id="personalisation-via-jekyll" class="slide level2">
+<h2>Personalisation (via Jekyll)</h2>
 <pre><code>&lt;user-name&gt;.github.io/
-├── index.html
-├── about.html
-├── style.css
-└── imgs/
-    └── me.png</code></pre>
-<p>links use <em>relative</em> paths:</p>
-<ul>
-<li><code>&lt;a href="about.html"&gt;About&lt;/a&gt;</code></li>
-<li><code>![](./imgs/me.png)</code></li>
-<li><code>&lt;link rel="stylesheet" href="style.css"&gt;</code></li>
-</ul>
+├── readme.md
+└── assets
+    └──css/
+        └── mystyle.css
+    └──images/
+        └── me.png</code></pre>
+<p>links use <em>relative</em> paths: <code>![](./assets/images/me.png)</code></p>
+<p>Add this HTML line to the top of <code>readme.md</code></p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode numberSource html number-lines code-with-copy"><code class="sourceCode html"><span id="cb6-1"><a href="" aria-label="1"></a><span class="dt">&lt;</span><span class="kw">link</span><span class="ot"> rel</span><span class="op">=</span><span class="st">"stylesheet"</span><span class="ot"> href</span><span class="op">=</span><span class="st">"/assets/css/mystyle.css"</span><span class="dt">&gt;</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="multiple-files" class="slide level2">
+<h2>Multiple files</h2>
+<p>Extra files, e.g., <code>about.md</code> are also processed and `about.html will be created.</p>
+<pre><code>&lt;user-name&gt;.github.io/
+├── about.md
+├── readme.md
+└── assets
+    └──css/
+        └── mystyle.css
+    └──images/
+        └── me.png</code></pre>
+<p>In file <code>about.md</code>: put two <code>---</code> lines at the top</p>
+<p>In file <code>readme.md</code>: link the new page with</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb8-1"><a href="" aria-label="1"></a><span class="co">[</span><span class="ot">About me</span><span class="co">](/about)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section></section>
 <section>
 <section id="potential-issues" class="title-slide slide level1 center">

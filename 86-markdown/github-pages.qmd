@@ -54,10 +54,11 @@ Today: the user site. The name of the repository is the magic word.
 
 Compare 
 
-  - source: [github.com/ale66/ale66.github.io](https://github.com/ale66/ale66.github.io){target="_blank"}, and
+- source: [github.com/ale66/ale66.github.io](https://github.com/ale66/ale66.github.io){target="_blank"}, and
     
-  - rendering: [ale66.github.io](https://ale66.github.io){target="_blank"}  
+- rendering: [ale66.github.io](https://ale66.github.io){target="_blank"}  
 
+[Jekyll](https://youtu.be/fqFjuX4VZmU?si=B13QTVh731BElPR0) runs in the background, on GitHub servers, to re-create the page at each commit
 
 ---
 
@@ -235,25 +236,55 @@ git push
 
 ---
 
-## A site with several pages
+## Personalisation (via Jekyll)
 
 ```
 <user-name>.github.io/
-├── index.html
-├── about.html
-├── style.css
-└── imgs/
-    └── me.png
+├── readme.md
+└── assets
+    └──css/
+        └── mystyle.css
+    └──images/
+        └── me.png
 ```
 
-links use *relative* paths:
+links use *relative* paths: `![](./assets/images/me.png)`
 
-- `<a href="about.html">About</a>`
-- `![](./imgs/me.png)`
-- `<link rel="stylesheet" href="style.css">`
+Add this HTML line to the top of `readme.md`
+
+```html
+<link rel="stylesheet" href="/assets/css/mystyle.css">
+```
+
+---
+
+## Multiple files
+
+Extra files, e.g., `about.md` are also processed and `about.html will be created.
+
+```
+<user-name>.github.io/
+├── about.md
+├── readme.md
+└── assets
+    └──css/
+        └── mystyle.css
+    └──images/
+        └── me.png
+```
+
+In file `about.md`: put two `---` lines at the top
+
+In file `readme.md`: link the new page with
+
+```markdown
+[About me](/about)
+```
 
 
 # Potential Issues
+
+---
 
 ## Unreachable
 
