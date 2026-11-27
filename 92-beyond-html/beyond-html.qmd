@@ -4,8 +4,10 @@ author: "ale66"
 format: 
   revealjs:
     footer: "[github.com/ale66/learn-web](https://github.com/ale66/learn-web)&nbsp;&nbsp;&nbsp;"
-    theme: [moon]
+    theme: [beige]
     preview-links: auto
+    link-external-newwindow: true
+    slide-number: c/t
     chalkboard: 
       boardmarker-width: 2
     mermaid:
@@ -21,17 +23,42 @@ execute:
 
 ---
 
+## Friday special arrangements
+
+Take 5 minutes to provide your feedback on this module:
+
+fill the (compulsory) questionnaire at
+
+[www.unimi.it/en/study/bachelor-and-master-study/following-your-programme-study/course-evaluation-questionnaire](https://www.unimi.it/en/study/bachelor-and-master-study/following-your-programme-study/course-evaluation-questionnaire
+
+
+
+
 ## Saturday special arrangements
 
 Around 10:30:  
 
-* end-of-class coffee at the *Babila Hostel-Bistro*
-  ![](https://lh5.googleusercontent.com/p/AF1QipP1Wuto-Oz-ww46cr3QKr8jMCIcxvBxG35KreOY=w408-h272-k-no)
+> you are invited for an end-of-class mid-morning coffee at the [Milan Conservatory 'G. Verdi'](https://maps.app.goo.gl/HxaeAtz49bV6fyxP6)
+
+
+![](./imgs/milan-conservatory.png)
 
 ---
 
+## Plan B arrangements
+
+*Babila Hostel-Bistro*
+
+![](./imgs/babila_hostel.jpg){width="20%"}
+
 <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2798.279171126722!2d9.200763676019859!3d45.46417993344038!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4786c6a3408cf573%3A0xa8d61b598dc3c668!2sBabila%20Hostel%20%26%20Bistrot!5e0!3m2!1sen!2sit!4v1701471672468!5m2!1sen!2sit" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
 
+
+Afterwards:
+
+Exam project supervision: book your slot
+
+Exam Scheduling: book your slot
 
 ---
 
@@ -60,15 +87,25 @@ need to learn and practice HTML, CSS and JS.
 
 ---
 
-2. Include a Bootstrap 5 template.
+2. Include a Bootstrap 5 template:
 
-Can you follow the [Bootstrap 5 Cheatsheet](https://getbootstrap.com/docs/5.0/examples/cheatsheet/)?
+- 12 columns
+
+- 4 (or 6) screen sizes
+
+- lots of classes to work with 
+
+Self-assessment: can you follow the [Bootstrap 5 Cheatsheet](https://getbootstrap.com/docs/5.0/examples/cheatsheet/)?
 
 ---
 
 3. include a [Wordpress](https://wordpress.com/) theme.
 
-Less control but a uniform, smooth appearence.
+- similar schema as BS5: styles and JS are linked up online
+
+- supports managing *items:* blog entries, products to be sold online
+
+- less control but a uniform, smooth appearance.
 
 ---
 
@@ -90,15 +127,14 @@ Create HTML files dynamically, by writing Python functions which return HTML cod
 
 Take module `C4CSS: Coding for the Computational Social Sciences (6CFU)` to learn Python.
 
-
 ---
 
-Mixing HTML and Python code in the same file:
+Example: mix HTML and Python code in the same file:
 
 ```html
 <!doctype html>
 <title>Hello from Flask</title>
-{% if name %}
+{% if name != ""%} # does variable name co
   <h1>Hello {{ name }}!</h1>
 {% else %}
   <h1>Hello, World!</h1>
@@ -153,7 +189,6 @@ On Apple, use [Homebrew](https://brew.sh/):
 brew install pandoc
 ```
 
-
 ---
 
 ## Work with Pandoc
@@ -167,7 +202,6 @@ pandoc --from=txt mytext.txt -t html -o mypage.html
 ```bash
 pandoc --standalone --from markdown --to html5 myfile.md -o myoutputfile.hmtl
 ```
-
 
 more examples [here](https://pandoc.org/demos.html).
 
@@ -183,9 +217,69 @@ pandoc --from markdown myideas.md \
 -V theme=dracula \
 -V transition=convex
 ```
+
 ---
 
-## Presentation vs. Web page
+## The Quarto software
+
+[Quarto](https://quarto.org/) = 4 programming languages to generate *data presentations*
+
+Builds on Pandoc
+
+Allows embedding code that generates displays
+
+Installation: same as Pandoc, but later 
+
+Today, default choice for science and *data journalism* (e.g., [here](https://data.spectator.co.uk/migration))
+
+
+---
+
+## Work with Quarto
+
+Magic commands to transform simple MD into documents:
+
+```bash
+quarto render my-half-cooked-ideas.qmd --to html -o my-half-cooked-page.html 
+```
+
+# YAML
+
+---
+
+## The YAML header {.smaller}
+
+The first block of a `.qmd` file, between two `---` lines:
+
+```yaml
+---
+title: "My deck"
+author: "ale66"
+date: today
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    transition: fade
+---
+```
+
+- `key: value` pairs; **indentation (2 spaces) defines nesting**
+- `title`, `author`, `date`: shown on the title slide
+- `format: revealjs`: renders the file as an HTML slide deck
+
+Options under `revealjs:` 
+
+  - `theme`, 
+  - `slide-number`, 
+  - `transition`, 
+  - ...
+
+---
+
+# Presentation as Web page
+
+---
 
 Today this distinction is blurring thanks to Javascript-based presentations that become web pages.
 
@@ -197,7 +291,6 @@ Yet, we see the rise of [manifold pages.](https://pantar.com/the-first/)
 
 
 # Remarkjs
-
 
 ---
 
@@ -243,7 +336,7 @@ Notice non-MD directives, e.g., `class: center, middle`
 
 ---
 
-## From MD to slides
+## From MD to slides: Pandoc
 
 Pandoc can generate a HTML file with slides
 
@@ -256,6 +349,46 @@ a slide separator is needed: it redefines the meaning of `---` in MD
 Sometimes `-----` is used.
 
 Idea: keep the Markdown in a separated file, keep the HTML and Javascript boilerplate in a general `index.html` file
+
+---
+
+From MD notes, eg, file `myideas.md` to a Revealjs pitch deck, eg. file `mypres.html` in one minute:
+
+```bash
+pandoc --from markdown myideas.md \
+--to revealjs -s --slide-level=2 \
+-o mypres.html \
+-V theme=dracula \
+-V transition=convex
+```
+
+---
+
+## From MD to slides: Quarto
+
+Quarto can generate a HTML file with slides
+
+Same conventions as Pandoc, which underpins Quarto
+
+Easier still:
+
+```bash
+quarto render myideas.md \
+--to revealjs \
+-o mypres.html \
+-V theme=dracula \
+-V transition=convex
+```
+
+. . .
+
+For reference:
+
+```bash
+quarto render myideas.md \
+--to pdf \
+-o mypres.pdf 
+```
 
 
 # Revealjs
@@ -270,16 +403,13 @@ Let's focus on [MD embeddings](https://revealjs.com/markdown/)
 
 ---
 
-From MD notes, eg, file `myideas.md` to a Revealjs pitch deck, eg. file `mypres.html` in one minute:
+## Revealjs: learn by copy+paste :smile:
 
-```bash
-pandoc --from markdown myideas.md \
---to revealjs -s --slide-level=2 \
--o mypres.html \
--V theme=dracula \
--V transition=convex
-```
-
+a. make sure to have the `Markdown-all-in-one` and `MD-preview` extensions on VS Code
+b. open `92-beyond-html/beyond-html.qmd`
+c. check the preview
+d. open `92-beyond-html/index.html` in Firefox
+e. now open the same vile from VS code: observe the HTML/JS injection
 
 ---
 
@@ -292,11 +422,11 @@ For reference, this was fashion in 1987
 ::::{.columns}
 
 :::{.column width="50%"}
-![](./imgs/1987-mens.jpg)
+![](./imgs/1987-mens.jpg){width="50%"}
 :::
 
 ::: {.column width="50%"}
-![](./imgs/1987-womens.jpg)
+![](./imgs/1987-womens.jpg){width="50%"}
 :::
 ::::
 
