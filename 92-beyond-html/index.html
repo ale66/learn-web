@@ -6,21 +6,27 @@
 <script src="beyond-html_files/libs/quarto-html/tippy.umd.min.js"></script>
 <link href="beyond-html_files/libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="beyond-html_files/libs/quarto-html/light-border.css" rel="stylesheet">
-<link href="beyond-html_files/libs/quarto-html/quarto-syntax-highlighting-dark-b758ccaa5987ceb1b75504551e579abf.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
-  <meta name="generator" content="quarto-1.8.26">
+<link href="beyond-html_files/libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.11.9">
 
   <meta name="author" content="ale66">
   <title>Learn Web</title>
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="beyond-html_files/libs/revealjs/dist/reset.css">
   <link rel="stylesheet" href="beyond-html_files/libs/revealjs/dist/reveal.css">
   <style>
-    code{white-space: pre-wrap;}
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
     span.smallcaps{font-variant: small-caps;}
-    div.columns{display: flex; gap: min(4vw, 1.5em);}
-    div.column{flex: auto; overflow-x: auto;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
     div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
     ul.task-list{list-style: none;}
     ul.task-list li input[type="checkbox"] {
@@ -56,46 +62,46 @@
         -khtml-user-select: none; -moz-user-select: none;
         -ms-user-select: none; user-select: none;
         padding: 0 4px; width: 4em;
+        color: #aaaaaa;
       }
-    pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+    pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
     div.sourceCode
-      { color: #f8f8f2;  }
+      { color: #003b4f; background-color: #f1f3f5; }
     @media screen {
     pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
     }
-    code span { color: #f8f8f2; } /* Normal */
-    code span.al { color: #f07178; } /* Alert */
-    code span.an { color: #d4d0ab; } /* Annotation */
-    code span.at { color: #00e0e0; } /* Attribute */
-    code span.bn { color: #d4d0ab; } /* BaseN */
-    code span.bu { color: #abe338; } /* BuiltIn */
-    code span.cf { color: #ffa07a; font-weight: bold; } /* ControlFlow */
-    code span.ch { color: #abe338; } /* Char */
-    code span.cn { color: #ffd700; } /* Constant */
-    code span.co { color: #f8f8f2; font-style: italic; } /* Comment */
-    code span.cv { color: #ffd700; } /* CommentVar */
-    code span.do { color: #f8f8f2; } /* Documentation */
-    code span.dt { color: #ffa07a; } /* DataType */
-    code span.dv { color: #d4d0ab; } /* DecVal */
-    code span.er { color: #f07178; text-decoration: underline; } /* Error */
-    code span.ex { color: #00e0e0; font-weight: bold; } /* Extension */
-    code span.fl { color: #d4d0ab; } /* Float */
-    code span.fu { color: #ffa07a; } /* Function */
-    code span.im { color: #abe338; } /* Import */
-    code span.in { color: #d4d0ab; } /* Information */
-    code span.kw { color: #ffa07a; font-weight: bold; } /* Keyword */
-    code span.op { color: #ffa07a; } /* Operator */
-    code span.ot { color: #00e0e0; } /* Other */
-    code span.pp { color: #dcc6e0; } /* Preprocessor */
-    code span.re { color: #00e0e0; background-color: #f8f8f2; } /* RegionMarker */
-    code span.sc { color: #abe338; } /* SpecialChar */
-    code span.ss { color: #abe338; } /* SpecialString */
-    code span.st { color: #abe338; } /* String */
-    code span.va { color: #00e0e0; } /* Variable */
-    code span.vs { color: #abe338; } /* VerbatimString */
-    code span.wa { color: #dcc6e0; } /* Warning */
+    code span { color: #003b4f; } /* Normal */
+    code span.al { color: #ad0000; } /* Alert */
+    code span.an { color: #5e5e5e; } /* Annotation */
+    code span.at { color: #657422; } /* Attribute */
+    code span.bn { color: #ad0000; } /* BaseN */
+    code span.bu { } /* BuiltIn */
+    code span.cf { color: #003b4f; font-weight: bold; } /* ControlFlow */
+    code span.ch { color: #20794d; } /* Char */
+    code span.cn { color: #8f5902; } /* Constant */
+    code span.co { color: #5e5e5e; } /* Comment */
+    code span.cv { color: #5e5e5e; font-style: italic; } /* CommentVar */
+    code span.do { color: #5e5e5e; font-style: italic; } /* Documentation */
+    code span.dt { color: #ad0000; } /* DataType */
+    code span.dv { color: #ad0000; } /* DecVal */
+    code span.er { color: #ad0000; } /* Error */
+    code span.ex { } /* Extension */
+    code span.fl { color: #ad0000; } /* Float */
+    code span.fu { color: #4758ab; } /* Function */
+    code span.im { color: #00769e; } /* Import */
+    code span.in { color: #5e5e5e; } /* Information */
+    code span.kw { color: #003b4f; font-weight: bold; } /* Keyword */
+    code span.op { color: #5e5e5e; } /* Operator */
+    code span.ot { color: #003b4f; } /* Other */
+    code span.pp { color: #ad0000; } /* Preprocessor */
+    code span.sc { color: #5e5e5e; } /* SpecialChar */
+    code span.ss { color: #20794d; } /* SpecialString */
+    code span.st { color: #20794d; } /* String */
+    code span.va { color: #111111; } /* Variable */
+    code span.vs { color: #20794d; } /* VerbatimString */
+    code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
   </style>
-  <link rel="stylesheet" href="beyond-html_files/libs/revealjs/dist/theme/quarto-06e768f098560084c2d7120de8ad04fb.css">
+  <link rel="stylesheet" href="beyond-html_files/libs/revealjs/dist/theme/quarto-66c8afa70d17f95b7a715508a397707d.css">
   <link href="beyond-html_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="beyond-html_files/libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
   <link href="beyond-html_files/libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
@@ -190,7 +196,7 @@
     }
   </style>
 </head>
-<body class="quarto-dark">
+<body class="quarto-light">
   <div class="reveal">
     <div class="slides">
 
@@ -200,7 +206,7 @@
 <div class="quarto-title-authors">
 <div class="quarto-title-author">
 <div class="quarto-title-author-name">
-ale66 
+ale66
 </div>
 </div>
 </div>
@@ -211,17 +217,29 @@ ale66
 <h1>Beyond HTML</h1>
 
 </section>
+<section id="friday-special-arrangements" class="slide level2">
+<h2>Friday special arrangements</h2>
+<p>Take 5 minutes to provide your feedback on this module:</p>
+<p>fill the (compulsory) questionnaire at</p>
+<p><a href="https://www.unimi.it/en/study/bachelor-and-master-study/following-your-programme-study/course-evaluation-questionnaire">www.unimi.it/en/study/bachelor-and-master-study/following-your-programme-study/course-evaluation-questionnaire</a></p>
+</section>
 <section id="saturday-special-arrangements" class="slide level2">
 <h2>Saturday special arrangements</h2>
 <p>Around 10:30:</p>
-<ul>
-<li>end-of-class coffee at the <em>Babila Hostel-Bistro</em> <img data-src="https://lh5.googleusercontent.com/p/AF1QipP1Wuto-Oz-ww46cr3QKr8jMCIcxvBxG35KreOY=w408-h272-k-no.png"></li>
-</ul>
-</section>
-<section class="slide level2">
+<blockquote>
+<p>you are invited for an end-of-class mid-morning coffee at the <a href="https://maps.app.goo.gl/HxaeAtz49bV6fyxP6">Milan Conservatory ‘G. Verdi’</a></p>
+</blockquote>
 
-<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2798.279171126722!2d9.200763676019859!3d45.46417993344038!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4786c6a3408cf573%3A0xa8d61b598dc3c668!2sBabila%20Hostel%20%26%20Bistrot!5e0!3m2!1sen!2sit!4v1701471672468!5m2!1sen!2sit" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+<img data-src="./imgs/milan-conservatory.png" class="r-stretch"></section>
+<section id="plan-b-arrangements" class="slide level2">
+<h2>Plan B arrangements</h2>
+<p><em>Babila Hostel-Bistro</em></p>
+
+<img data-src="./imgs/babila_hostel.jpg" style="width:20.0%" class="r-stretch"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2798.279171126722!2d9.200763676019859!3d45.46417993344038!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4786c6a3408cf573%3A0xa8d61b598dc3c668!2sBabila%20Hostel%20%26%20Bistrot!5e0!3m2!1sen!2sit!4v1701471672468!5m2!1sen!2sit" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
 </iframe>
+<p>Afterwards:</p>
+<p>Exam project supervision: book your slot</p>
+<p>Exam Scheduling: book your slot</p>
 </section>
 <section id="web-pages-today" class="slide level2">
 <h2>Web pages, today</h2>
@@ -245,16 +263,25 @@ ale66
 <section class="slide level2">
 
 <ol start="2" type="1">
-<li>Include a Bootstrap 5 template.</li>
+<li>Include a Bootstrap 5 template:</li>
 </ol>
-<p>Can you follow the <a href="https://getbootstrap.com/docs/5.0/examples/cheatsheet/">Bootstrap 5 Cheatsheet</a>?</p>
+<ul>
+<li><p>12 columns</p></li>
+<li><p>4 (or 6) screen sizes</p></li>
+<li><p>lots of classes to work with</p></li>
+</ul>
+<p>Self-assessment: can you follow the <a href="https://getbootstrap.com/docs/5.0/examples/cheatsheet/">Bootstrap 5 Cheatsheet</a>?</p>
 </section>
 <section class="slide level2">
 
 <ol start="3" type="1">
 <li>include a <a href="https://wordpress.com/">Wordpress</a> theme.</li>
 </ol>
-<p>Less control but a uniform, smooth appearence.</p>
+<ul>
+<li><p>similar schema as BS5: styles and JS are linked up online</p></li>
+<li><p>supports managing <em>items:</em> blog entries, products to be sold online</p></li>
+<li><p>less control but a uniform, smooth appearance.</p></li>
+</ul>
 </section>
 <section class="slide level2">
 
@@ -276,14 +303,14 @@ ale66
 </section>
 <section class="slide level2">
 
-<p>Mixing HTML and Python code in the same file:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode numberSource html number-lines code-with-copy"><code class="sourceCode html"><span id="cb1-1"><a href=""></a><span class="dt">&lt;!doctype</span> html<span class="dt">&gt;</span></span>
-<span id="cb1-2"><a href=""></a><span class="dt">&lt;</span><span class="kw">title</span><span class="dt">&gt;</span>Hello from Flask<span class="dt">&lt;/</span><span class="kw">title</span><span class="dt">&gt;</span></span>
-<span id="cb1-3"><a href=""></a>{% if name %}</span>
-<span id="cb1-4"><a href=""></a>  <span class="dt">&lt;</span><span class="kw">h1</span><span class="dt">&gt;</span>Hello {{ name }}!<span class="dt">&lt;/</span><span class="kw">h1</span><span class="dt">&gt;</span></span>
-<span id="cb1-5"><a href=""></a>{% else %}</span>
-<span id="cb1-6"><a href=""></a>  <span class="dt">&lt;</span><span class="kw">h1</span><span class="dt">&gt;</span>Hello, World!<span class="dt">&lt;/</span><span class="kw">h1</span><span class="dt">&gt;</span></span>
-<span id="cb1-7"><a href=""></a>{% endif %}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Example: mix HTML and Python code in the same file:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode numberSource html number-lines code-with-copy"><code class="sourceCode html"><span id="cb1-1"><a href="" aria-label="1"></a><span class="dt">&lt;!doctype</span> html<span class="dt">&gt;</span></span>
+<span id="cb1-2"><a href="" aria-label="2"></a><span class="dt">&lt;</span><span class="kw">title</span><span class="dt">&gt;</span>Hello from Flask<span class="dt">&lt;/</span><span class="kw">title</span><span class="dt">&gt;</span></span>
+<span id="cb1-3"><a href="" aria-label="3"></a>{% if name != ""%} # does variable name co</span>
+<span id="cb1-4"><a href="" aria-label="4"></a>  <span class="dt">&lt;</span><span class="kw">h1</span><span class="dt">&gt;</span>Hello {{ name }}!<span class="dt">&lt;/</span><span class="kw">h1</span><span class="dt">&gt;</span></span>
+<span id="cb1-5"><a href="" aria-label="5"></a>{% else %}</span>
+<span id="cb1-6"><a href="" aria-label="6"></a>  <span class="dt">&lt;</span><span class="kw">h1</span><span class="dt">&gt;</span>Hello, World!<span class="dt">&lt;/</span><span class="kw">h1</span><span class="dt">&gt;</span></span>
+<span id="cb1-7"><a href="" aria-label="7"></a>{% endif %}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section></section>
 <section>
 <section id="advanced-mark-up" class="title-slide slide level1 center">
@@ -308,26 +335,78 @@ ale66
 <p><a href="https://pandoc.org/">Pandoc</a> = all documents.</p>
 <p>Peels the decorations out, gives the content to the needed <strong>injector</strong></p>
 <p>On Win, install it via <a href="https://community.chocolatey.org/packages/pandoc">Chocolatey</a>:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href=""></a><span class="ex">choco</span> install pandoc</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="" aria-label="1"></a><span class="ex">choco</span> install pandoc</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>On Apple, use <a href="https://brew.sh/">Homebrew</a>:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb3-1"><a href=""></a><span class="ex">brew</span> install pandoc</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb3-1"><a href="" aria-label="1"></a><span class="ex">brew</span> install pandoc</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 <section id="work-with-pandoc" class="slide level2">
 <h2>Work with Pandoc</h2>
 <p>Magic commands to transform files:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb4-1"><a href=""></a><span class="ex">pandoc</span> <span class="at">--from</span><span class="op">=</span>txt mytext.txt <span class="at">-t</span> html <span class="at">-o</span> mypage.html </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb5-1"><a href=""></a><span class="ex">pandoc</span> <span class="at">--standalone</span> <span class="at">--from</span> markdown <span class="at">--to</span> html5 myfile.md <span class="at">-o</span> myoutputfile.hmtl</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb4-1"><a href="" aria-label="1"></a><span class="ex">pandoc</span> <span class="at">--from</span><span class="op">=</span>txt mytext.txt <span class="at">-t</span> html <span class="at">-o</span> mypage.html </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb5-1"><a href="" aria-label="1"></a><span class="ex">pandoc</span> <span class="at">--standalone</span> <span class="at">--from</span> markdown <span class="at">--to</span> html5 myfile.md <span class="at">-o</span> myoutputfile.hmtl</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>more examples <a href="https://pandoc.org/demos.html">here</a>.</p>
 <p>Try it into the <a href="https://pandoc.org/try/">online sandbox</a></p>
 <p>Example: Revealjs slides</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb6-1"><a href=""></a><span class="ex">pandoc</span> <span class="at">--from</span> markdown myideas.md <span class="dt">\</span></span>
-<span id="cb6-2"><a href=""></a>--to revealjs <span class="at">-s</span> <span class="at">--slide-level</span><span class="op">=</span>2 <span class="dt">\</span></span>
-<span id="cb6-3"><a href=""></a>-o mypres.html <span class="dt">\</span></span>
-<span id="cb6-4"><a href=""></a>-V theme=dracula <span class="dt">\</span></span>
-<span id="cb6-5"><a href=""></a>-V transition=convex</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb6-1"><a href="" aria-label="1"></a><span class="ex">pandoc</span> <span class="at">--from</span> markdown myideas.md <span class="dt">\</span></span>
+<span id="cb6-2"><a href="" aria-label="2"></a>--to revealjs <span class="at">-s</span> <span class="at">--slide-level</span><span class="op">=</span>2 <span class="dt">\</span></span>
+<span id="cb6-3"><a href="" aria-label="3"></a>-o mypres.html <span class="dt">\</span></span>
+<span id="cb6-4"><a href="" aria-label="4"></a>-V theme=dracula <span class="dt">\</span></span>
+<span id="cb6-5"><a href="" aria-label="5"></a>-V transition=convex</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
-<section id="presentation-vs.-web-page" class="slide level2">
-<h2>Presentation vs.&nbsp;Web page</h2>
+<section id="the-quarto-software" class="slide level2">
+<h2>The Quarto software</h2>
+<p><a href="https://quarto.org/">Quarto</a> = 4 programming languages to generate <em>data presentations</em></p>
+<p>Builds on Pandoc</p>
+<p>Allows embedding code that generates displays</p>
+<p>Installation: same as Pandoc, but later</p>
+<p>Today, default choice for science and <em>data journalism</em> (e.g., <a href="https://data.spectator.co.uk/migration">here</a>)</p>
+</section>
+<section id="work-with-quarto" class="slide level2">
+<h2>Work with Quarto</h2>
+<p>Magic commands to transform simple MD into documents:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb7-1"><a href="" aria-label="1"></a><span class="ex">quarto</span> render my-half-cooked-ideas.qmd <span class="at">--to</span> html <span class="at">-o</span> my-half-cooked-page.html </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section></section>
+<section>
+<section id="yaml" class="title-slide slide level1 center">
+<h1>YAML</h1>
+
+</section>
+<section id="the-yaml-header" class="slide level2 smaller">
+<h2>The YAML header</h2>
+<p>The first block of a <code>.qmd</code> file, between two <code>---</code> lines:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode numberSource yaml number-lines code-with-copy"><code class="sourceCode yaml"><span id="cb8-1"><a href="" aria-label="1"></a><span class="pp">---</span></span>
+<span id="cb8-2"><a href="" aria-label="2"></a><span class="fu">title</span><span class="kw">:</span><span class="at"> </span><span class="st">"My deck"</span></span>
+<span id="cb8-3"><a href="" aria-label="3"></a><span class="fu">author</span><span class="kw">:</span><span class="at"> </span><span class="st">"ale66"</span></span>
+<span id="cb8-4"><a href="" aria-label="4"></a><span class="fu">date</span><span class="kw">:</span><span class="at"> today</span></span>
+<span id="cb8-5"><a href="" aria-label="5"></a><span class="fu">format</span><span class="kw">:</span></span>
+<span id="cb8-6"><a href="" aria-label="6"></a><span class="at">  </span><span class="fu">revealjs</span><span class="kw">:</span></span>
+<span id="cb8-7"><a href="" aria-label="7"></a><span class="at">    </span><span class="fu">theme</span><span class="kw">:</span><span class="at"> simple</span></span>
+<span id="cb8-8"><a href="" aria-label="8"></a><span class="at">    </span><span class="fu">slide-number</span><span class="kw">:</span><span class="at"> </span><span class="ch">true</span></span>
+<span id="cb8-9"><a href="" aria-label="9"></a><span class="at">    </span><span class="fu">transition</span><span class="kw">:</span><span class="at"> fade</span></span>
+<span id="cb8-10"><a href="" aria-label="10"></a><span class="pp">---</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<ul>
+<li><code>key: value</code> pairs; <strong>indentation (2 spaces) defines nesting</strong></li>
+<li><code>title</code>, <code>author</code>, <code>date</code>: shown on the title slide</li>
+<li><code>format: revealjs</code>: renders the file as an HTML slide deck</li>
+</ul>
+<p>Options under <code>revealjs:</code></p>
+<ul>
+<li><code>theme</code>,</li>
+<li><code>slide-number</code>,</li>
+<li><code>transition</code>,</li>
+<li>…</li>
+</ul>
+</section>
+<section class="slide level2">
+
+</section></section>
+<section>
+<section id="presentation-as-web-page" class="title-slide slide level1 center">
+<h1>Presentation as Web page</h1>
+
+</section>
+<section class="slide level2">
+
 <p>Today this distinction is blurring thanks to Javascript-based presentations that become web pages.</p>
 <ul>
 <li><p>presentation: synchronous, restricted</p></li>
@@ -351,35 +430,61 @@ ale66
 <section class="slide level2">
 
 <p>See the source of the <a href="https://remarkjs.com/#1">intro slides to Remarkjs</a></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode numberSource html number-lines code-with-copy"><code class="sourceCode html"><span id="cb7-1"><a href=""></a><span class="dt">&lt;!DOCTYPE</span> html<span class="dt">&gt;</span></span>
-<span id="cb7-2"><a href=""></a><span class="dt">&lt;</span><span class="kw">html</span><span class="dt">&gt;</span></span>
-<span id="cb7-3"><a href=""></a>  <span class="dt">&lt;</span><span class="kw">head</span><span class="dt">&gt;</span></span>
-<span id="cb7-4"><a href=""></a>    ...</span>
-<span id="cb7-5"><a href=""></a>  <span class="dt">&lt;/</span><span class="kw">head</span><span class="dt">&gt;</span></span>
-<span id="cb7-6"><a href=""></a>  <span class="dt">&lt;</span><span class="kw">body</span><span class="dt">&gt;</span></span>
-<span id="cb7-7"><a href=""></a>    <span class="dt">&lt;</span><span class="kw">textarea</span><span class="ot"> id</span><span class="op">=</span><span class="st">"source"</span><span class="dt">&gt;</span></span>
-<span id="cb7-8"><a href=""></a>      name: inverse</span>
-<span id="cb7-9"><a href=""></a>      layout: true</span>
-<span id="cb7-10"><a href=""></a>      class: center, middle, inverse</span>
-<span id="cb7-11"><a href=""></a>      </span>
-<span id="cb7-12"><a href=""></a>      ---</span>
-<span id="cb7-13"><a href=""></a></span>
-<span id="cb7-14"><a href=""></a>      # remark</span>
-<span id="cb7-15"><a href=""></a></span>
-<span id="cb7-16"><a href=""></a>      [ri-mahrk]</span>
-<span id="cb7-17"><a href=""></a></span>
-<span id="cb7-18"><a href=""></a>      .footnote[Go directly to [project site](https://github.com/gnab/remark)]</span>
-<span id="cb7-19"><a href=""></a>---</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode numberSource html number-lines code-with-copy"><code class="sourceCode html"><span id="cb9-1"><a href="" aria-label="1"></a><span class="dt">&lt;!DOCTYPE</span> html<span class="dt">&gt;</span></span>
+<span id="cb9-2"><a href="" aria-label="2"></a><span class="dt">&lt;</span><span class="kw">html</span><span class="dt">&gt;</span></span>
+<span id="cb9-3"><a href="" aria-label="3"></a>  <span class="dt">&lt;</span><span class="kw">head</span><span class="dt">&gt;</span></span>
+<span id="cb9-4"><a href="" aria-label="4"></a>    ...</span>
+<span id="cb9-5"><a href="" aria-label="5"></a>  <span class="dt">&lt;/</span><span class="kw">head</span><span class="dt">&gt;</span></span>
+<span id="cb9-6"><a href="" aria-label="6"></a>  <span class="dt">&lt;</span><span class="kw">body</span><span class="dt">&gt;</span></span>
+<span id="cb9-7"><a href="" aria-label="7"></a>    <span class="dt">&lt;</span><span class="kw">textarea</span><span class="ot"> id</span><span class="op">=</span><span class="st">"source"</span><span class="dt">&gt;</span></span>
+<span id="cb9-8"><a href="" aria-label="8"></a>      name: inverse</span>
+<span id="cb9-9"><a href="" aria-label="9"></a>      layout: true</span>
+<span id="cb9-10"><a href="" aria-label="10"></a>      class: center, middle, inverse</span>
+<span id="cb9-11"><a href="" aria-label="11"></a>      </span>
+<span id="cb9-12"><a href="" aria-label="12"></a>      ---</span>
+<span id="cb9-13"><a href="" aria-label="13"></a></span>
+<span id="cb9-14"><a href="" aria-label="14"></a>      # remark</span>
+<span id="cb9-15"><a href="" aria-label="15"></a></span>
+<span id="cb9-16"><a href="" aria-label="16"></a>      [ri-mahrk]</span>
+<span id="cb9-17"><a href="" aria-label="17"></a></span>
+<span id="cb9-18"><a href="" aria-label="18"></a>      .footnote[Go directly to [project site](https://github.com/gnab/remark)]</span>
+<span id="cb9-19"><a href="" aria-label="19"></a>---</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Notice non-MD directives, e.g., <code>class: center, middle</code></p>
 </section>
-<section id="from-md-to-slides" class="slide level2">
-<h2>From MD to slides</h2>
+<section id="from-md-to-slides-pandoc" class="slide level2">
+<h2>From MD to slides: Pandoc</h2>
 <p>Pandoc can generate a HTML file with slides</p>
 <p>Use MD annotations with two extra conventions</p>
 <p>By default, <code>#</code> for section title and <code>##</code> for slide title</p>
 <p>a slide separator is needed: it redefines the meaning of <code>---</code> in MD</p>
 <p>Sometimes <code>-----</code> is used.</p>
 <p>Idea: keep the Markdown in a separated file, keep the HTML and Javascript boilerplate in a general <code>index.html</code> file</p>
+</section>
+<section class="slide level2">
+
+<p>From MD notes, eg, file <code>myideas.md</code> to a Revealjs pitch deck, eg. file <code>mypres.html</code> in one minute:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb10-1"><a href="" aria-label="1"></a><span class="ex">pandoc</span> <span class="at">--from</span> markdown myideas.md <span class="dt">\</span></span>
+<span id="cb10-2"><a href="" aria-label="2"></a>--to revealjs <span class="at">-s</span> <span class="at">--slide-level</span><span class="op">=</span>2 <span class="dt">\</span></span>
+<span id="cb10-3"><a href="" aria-label="3"></a>-o mypres.html <span class="dt">\</span></span>
+<span id="cb10-4"><a href="" aria-label="4"></a>-V theme=dracula <span class="dt">\</span></span>
+<span id="cb10-5"><a href="" aria-label="5"></a>-V transition=convex</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="from-md-to-slides-quarto" class="slide level2">
+<h2>From MD to slides: Quarto</h2>
+<p>Quarto can generate a HTML file with slides</p>
+<p>Same conventions as Pandoc, which underpins Quarto</p>
+<p>Easier still:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb11"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb11-1"><a href="" aria-label="1"></a><span class="ex">quarto</span> render myideas.md <span class="dt">\</span></span>
+<span id="cb11-2"><a href="" aria-label="2"></a>--to revealjs <span class="dt">\</span></span>
+<span id="cb11-3"><a href="" aria-label="3"></a>-o mypres.html <span class="dt">\</span></span>
+<span id="cb11-4"><a href="" aria-label="4"></a>-V theme=dracula <span class="dt">\</span></span>
+<span id="cb11-5"><a href="" aria-label="5"></a>-V transition=convex</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="fragment">
+<p>For reference:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb12"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb12-1"><a href="" aria-label="1"></a><span class="ex">quarto</span> render myideas.md <span class="dt">\</span></span>
+<span id="cb12-2"><a href="" aria-label="2"></a>--to pdf <span class="dt">\</span></span>
+<span id="cb12-3"><a href="" aria-label="3"></a>-o mypres.pdf </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
 </section></section>
 <section>
 <section id="revealjs" class="title-slide slide level1 center">
@@ -392,14 +497,15 @@ ale66
 <p>A refined set of Javascript embeddings is available from <a href="revealjs.com">the main site</a></p>
 <p>Let’s focus on <a href="https://revealjs.com/markdown/">MD embeddings</a></p>
 </section>
-<section class="slide level2">
-
-<p>From MD notes, eg, file <code>myideas.md</code> to a Revealjs pitch deck, eg. file <code>mypres.html</code> in one minute:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb8-1"><a href=""></a><span class="ex">pandoc</span> <span class="at">--from</span> markdown myideas.md <span class="dt">\</span></span>
-<span id="cb8-2"><a href=""></a>--to revealjs <span class="at">-s</span> <span class="at">--slide-level</span><span class="op">=</span>2 <span class="dt">\</span></span>
-<span id="cb8-3"><a href=""></a>-o mypres.html <span class="dt">\</span></span>
-<span id="cb8-4"><a href=""></a>-V theme=dracula <span class="dt">\</span></span>
-<span id="cb8-5"><a href=""></a>-V transition=convex</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<section id="revealjs-learn-by-copypaste" class="slide level2">
+<h2>Revealjs: learn by copy+paste <span class="emoji" data-emoji="smile">😄</span></h2>
+<ol type="a">
+<li>make sure to have the <code>Markdown-all-in-one</code> and <code>MD-preview</code> extensions on VS Code</li>
+<li>open <code>92-beyond-html/beyond-html.qmd</code></li>
+<li>check the preview</li>
+<li>open <code>92-beyond-html/index.html</code> in Firefox</li>
+<li>now open the same vile from VS code: observe the HTML/JS injection</li>
+</ol>
 </section>
 <section id="what-about-powerpoint" class="slide level2">
 <h2>What about Powerpoint?</h2>
@@ -407,9 +513,9 @@ ale66
 <p>For reference, this was fashion in 1987</p>
 <div class="columns">
 <div class="column" style="width:50%;">
-<p><img data-src="./imgs/1987-mens.jpg"></p>
+<p><img data-src="./imgs/1987-mens.jpg" style="width:50.0%"></p>
 </div><div class="column" style="width:50%;">
-<p><img data-src="./imgs/1987-womens.jpg"></p>
+<p><img data-src="./imgs/1987-womens.jpg" style="width:50.0%"></p>
 </div></div>
 </section>
 <section class="slide level2">
@@ -460,7 +566,7 @@ ale66
 'autoAnimateDuration': 1,
 'autoAnimateUnmatched': true,
 'jumpToSlide': true,
-'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"<i class=\"fas fa-gear\"></i>","content":"<ul class=\"slide-menu-items\">\n<li class=\"slide-tool-item active\" data-item=\"0\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\"><kbd>f</kbd> Fullscreen</a></li>\n<li class=\"slide-tool-item\" data-item=\"1\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\"><kbd>s</kbd> Speaker View</a></li>\n<li class=\"slide-tool-item\" data-item=\"2\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\"><kbd>o</kbd> Slide Overview</a></li>\n<li class=\"slide-tool-item\" data-item=\"3\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\"><kbd>e</kbd> PDF Export Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"4\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\"><kbd>r</kbd> Scroll View Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"5\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleChalkboard(event)\"><kbd>b</kbd> Toggle Chalkboard</a></li>\n<li class=\"slide-tool-item\" data-item=\"6\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleNotesCanvas(event)\"><kbd>c</kbd> Toggle Notes Canvas</a></li>\n<li class=\"slide-tool-item\" data-item=\"7\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.downloadDrawings(event)\"><kbd>d</kbd> Download Drawings</a></li>\n<li class=\"slide-tool-item\" data-item=\"8\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\"><kbd>?</kbd> Keyboard Help</a></li>\n</ul>"}],"openButton":true},
+'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"\u003ci class=\"fas fa-gear\">\u003c/i>","content":"\u003cul class=\"slide-menu-items\">\n\u003cli class=\"slide-tool-item active\" data-item=\"0\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\">\u003ckbd>f\u003c/kbd> Fullscreen\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"1\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\">\u003ckbd>s\u003c/kbd> Speaker View\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"2\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\">\u003ckbd>o\u003c/kbd> Slide Overview\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"3\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\">\u003ckbd>e\u003c/kbd> PDF Export Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"4\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\">\u003ckbd>r\u003c/kbd> Scroll View Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"5\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.toggleChalkboard(event)\">\u003ckbd>b\u003c/kbd> Toggle Chalkboard\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"6\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.toggleNotesCanvas(event)\">\u003ckbd>c\u003c/kbd> Toggle Notes Canvas\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"7\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.downloadDrawings(event)\">\u003ckbd>d\u003c/kbd> Download Drawings\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"8\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\">\u003ckbd>?\u003c/kbd> Keyboard Help\u003c/a>\u003c/li>\n\u003c/ul>"}],"openButton":true,"openButtonLabel":"Slide menu"},
 'chalkboard': {"buttons":true,"boardmarkerWidth":2},
 'smaller': false,
  
@@ -482,7 +588,7 @@ ale66
         progress: true,
 
         // Display the page number of the current slide
-        slideNumber: false,
+        slideNumber: 'c/t',
 
         // 'all', 'print', or 'speaker'
         showSlideNumber: 'all',
@@ -712,11 +818,30 @@ ale66
           var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
           var mailtoRegex = new RegExp(/^mailto:/);
             var filterRegex = new RegExp('/' + window.location.host + '/');
+          const newWindowLabel = "(opens in a new tab)";
+          const newWindowNoteId = "quarto-ext-newwindow-label";
+          // Links reference one hidden label through aria-describedby, so the
+          // announcement never changes their accessible name.
+          var describeNewWindow = (link) => {
+            if (!window.document.getElementById(newWindowNoteId)) {
+              var newWindowNote = window.document.createElement("span");
+              newWindowNote.id = newWindowNoteId;
+              newWindowNote.hidden = true;
+              newWindowNote.textContent = newWindowLabel;
+              window.document.body.appendChild(newWindowNote);
+            }
+            var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+            if (!describedBy.includes(newWindowNoteId)) {
+              describedBy.push(newWindowNoteId);
+              link.setAttribute("aria-describedby", describedBy.join(" "));
+            }
+          }
           var isInternal = (href) => {
               return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
           }
           // Inspect non-navigation links and adorn them if external
-         var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+          window.quartoDecorateExternalLinks = function (root) {
+         var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
           for (var i=0; i<links.length; i++) {
             const link = links[i];
             if (!isInternal(link.href)) {
@@ -725,8 +850,75 @@ ale66
               if (link.dataset.originalHref !== undefined) {
                 link.href = link.dataset.originalHref;
               }
+                // target, if specified
+                link.setAttribute("target", "_blank");
+                if (link.getAttribute("rel") === null) {
+                  link.setAttribute("rel", "noopener");
+                }
+                describeNewWindow(link);
+              if (!link.classList.contains('no-external-icon')) {
+              }
             }
           }
+          };
+          window.quartoDecorateExternalLinks(window.document);
+        // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+        // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+        const hideOnEscAndFocusOut = {
+          name: 'hideOnEscAndFocusOut',
+          defaultValue: true,
+          fn(instance) {
+            const dismiss = () => {
+              // A show scheduled by the trigger delay would otherwise reopen it
+              instance.clearDelayTimeouts();
+              instance.hide();
+            };
+            const onKeyDown = (event) => {
+              if (event.key !== 'Escape') {
+                return;
+              }
+              // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+              // except an open reveal.js slide menu, which Esc should close too.
+              // The menu handles keys only when its keyboard option is on.
+              const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+                window.Reveal.getConfig().menu?.keyboard !== false;
+              if (!menuHandlesEsc) {
+                event.stopPropagation();
+              }
+              if (instance.popper.contains(window.document.activeElement)) {
+                // Disabled while refocusing so the focus trigger does not reopen it
+                instance.disable();
+                instance.reference.focus();
+                instance.enable();
+              }
+              dismiss();
+            };
+            const onFocusOut = (event) => {
+              const target = event.relatedTarget;
+              if (target && !instance.reference.contains(target) &&
+                  !instance.popper.contains(target)) {
+                dismiss();
+              }
+            };
+            // On the trigger too: a click trigger (code-annotations: select) has no
+            // blur handling. Attached for the instance's lifetime so leaving the
+            // trigger also cancels a show still pending on the trigger delay.
+            instance.reference.addEventListener('focusout', onFocusOut);
+            return {
+              onShow() {
+                window.document.addEventListener('keydown', onKeyDown, true);
+                instance.popper.addEventListener('focusout', onFocusOut);
+              },
+              onHide() {
+                window.document.removeEventListener('keydown', onKeyDown, true);
+                instance.popper.removeEventListener('focusout', onFocusOut);
+              },
+              onDestroy() {
+                instance.reference.removeEventListener('focusout', onFocusOut);
+              },
+            };
+          },
+        };
         function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
           const config = {
             allowHTML: true,
@@ -740,6 +932,7 @@ ale66
             interactiveBorder: 10,
             theme: 'light-border',
             placement: 'bottom-start',
+            plugins: [hideOnEscAndFocusOut],
           };
           if (contentFn) {
             config.content = contentFn;
