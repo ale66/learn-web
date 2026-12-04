@@ -4,8 +4,10 @@ author: "ale66"
 format: 
   revealjs:
     footer: "[github.com/ale66/learn-web](https://github.com/ale66/learn-web)&nbsp;&nbsp;&nbsp;"
-    theme: [moon]
+    theme: [beige]
     preview-links: auto
+    link-external-newwindow: true
+    slide-number: c/t
     chalkboard: 
       boardmarker-width: 2
     mermaid:
@@ -223,6 +225,7 @@ voil&agrave;!
 
 # Extensions
 
+![](./imgs/qmd-how-it-works.png){width="60%"}
 
 ---
 
@@ -240,3 +243,8 @@ all we've seen about Markdown to Revealjs is valid in Quarto
 
 See the presentation of [Quarto-appearance](https://github.com/martinomagnifico/quarto-appearance)
 
+---
+
+## Quarto on top of Pandoc
+
+![](./imgs/qmd-how-it-works.png){width="60%"}
